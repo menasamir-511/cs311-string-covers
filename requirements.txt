@@ -1,0 +1,5 @@
+# covers.py and test_covers.py use only the Python standard library.
+#
+# There are no external dependencies, so there is nothing to install.
+# Running "pip install -r requirements.txt" installs nothing and exits
+# successfully. You only need Python 3.8 or newer.
